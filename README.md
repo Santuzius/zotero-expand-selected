@@ -20,7 +20,7 @@ Each entry appears only when at least one selected item can be expanded or colla
 
 ## How it works
 
-The entries are registered through Zotero's menu API and call the same functions of the items list as the arrow keys, so they behave alike. Disabling or removing the plugin takes the entries away.
+The entries call the same functions of the items list as the arrow keys, so they behave alike. They also work while annotations are selected. Disabling or removing the plugin takes the entries away.
 
 ## Building
 

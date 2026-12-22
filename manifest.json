@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Expand Selected",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds \"Expand Items\" and \"Collapse Items\" to the context menu of the items list, for the selected items only",
   "author": "Alexander Menzel",
   "homepage_url": "https://github.com/Santuzius/zotero-expand-selected",
