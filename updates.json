@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "expand-selected@santuzius.github.io": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/Santuzius/zotero-expand-selected/releases/download/v1.0.0/zotero-expand-selected.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "8.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
